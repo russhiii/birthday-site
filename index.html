@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>For You 💖</title>
+
+    <!-- 📱 MOBILE SUPPORT -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 💖 HEARTS -->
+<div id="hearts"></div>
+
+<!-- 🌸 PAGE 1 -->
+<div class="page active" id="page1">
+    <h1 class="glow">Hey You... 💖</h1>
+    <p>I made something super special for you 💕</p>
+
+    <div class="characters">
+        <img src="dino.avif">
+        <img src="elephant.jpg">
+    </div>
+
+    <button onclick="nextPage(2)">Enter 💖</button>
+</div>
+
+<!-- ⏳ PAGE 2 -->
+<div class="page" id="page2">
+    <h2>Counting down to your special day 💖</h2>
+
+    <h3 id="countdown"></h3>
+
+    <button onclick="nextPage(3)">Next ➡️</button>
+</div>
+
+<!-- 🦖🐘 PAGE 3 -->
+<div class="page" id="page3">
+
+    <div class="characters">
+        <img src="dino2.avif">
+        <img src="elephant.jpg">
+    </div>
+
+    <p id="story"></p>
+
+    <!-- 🎈 -->
+    <div id="balloons"></div>
+
+    <!-- 🎉 -->
+    <div id="confetti"></div>
+
+    <h1 id="finalText"></h1>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
